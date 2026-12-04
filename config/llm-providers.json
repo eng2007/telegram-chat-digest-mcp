@@ -1,0 +1,73 @@
+{
+  "providers": [
+    {
+      "id": "9router",
+      "label": "9router",
+      "apiType": "openai",
+      "endpoint": "http://localhost:20128/v1/messages",
+      "defaultModel": "cx/gpt-5.4",
+      "models": [
+        {
+          "id": "cx/gpt-5.4",
+          "label": "cx/gpt-5.4"
+        }
+      ],
+      "apiKeyEnv": "NINE_ROUTER_API_KEY"
+    },
+    {
+      "id": "opencode-go-openai",
+      "label": "OpenCode GO OpenAI",
+      "apiType": "openai",
+      "endpoint": "https://opencode.ai/zen/go/v1/chat/completions",
+      "apiKeyEnv": "GO_API_KEY",
+      "defaultModel": "glm-5",
+      "models": [
+        {
+          "id": "glm-5",
+          "label": "GLM-5"
+        },
+        {
+          "id": "kimi-k2.5",
+          "label": "Kimi K2.5"
+        }
+      ]
+    },
+    {
+      "id": "opencode-go-anthropic",
+      "label": "OpenCode GO Anthropic",
+      "apiType": "anthropic",
+      "endpoint": "https://opencode.ai/zen/go/v1/messages",
+      "apiKeyEnv": "GO_API_KEY",
+      "anthropicVersion": "2023-06-01",
+      "defaultModel": "minimax-m2.7",
+      "models": [
+        {
+          "id": "minimax-m2.7",
+          "label": "MiniMax M2.7"
+        },
+        {
+          "id": "minimax-m2.5",
+          "label": "MiniMax M2.5"
+        }
+      ]
+    },
+    {
+      "id": "docker-proxy-antrophic",
+      "label": "Docker Gordon",
+      "apiType": "anthropic",
+      "endpoint": "http://127.0.0.1:8787/v1/messages",
+      "defaultModel": "claude-haiku-4-5",
+      "models": [
+        {
+          "id": "claude-sonnet-4-5-20250929",
+          "label": "claude-sonnet-4-5"
+        },
+        {
+          "id": "claude-haiku-4-5-20251001",
+          "label": "claude-haiku-4-5"
+        }
+      ],
+      "apiKeyEnv": "DOCKER_GORDON_API_KEY"
+    }
+  ]
+}
